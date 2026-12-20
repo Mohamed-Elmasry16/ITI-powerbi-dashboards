@@ -13,7 +13,7 @@ A curated portfolio of interactive **Power BI** dashboards developed during ITI 
 ## Architecture
 
 ```mermaid
-flowchart LR
+flowchart TD
     DATA[Business Datasets] --> MODEL[Data Modeling & Transformation]
     MODEL --> D1[Sales Performance Dashboard]
     MODEL --> D2[Executive Insights Dashboard]
